@@ -1,34 +1,24 @@
-each grow run can have the following information:
+a grow run can include any of the following:
 
-grow run details
+* name
 
-name
+* start & end datetimesRUD 
 
-start & end datetimesRUD 
+* durationR
+  calculated from start & end date time
 
-durationR
+## harvests
+   * harvestCRU
+      * # of leaves harvested
+      * weight of harvest in grams
+      * datetime of harvest
+      * harvest summaryR
 
-calculated from start & end date time
+   * total weight harvested in grams
+   * total # of leaves harvested
+   * average weight of a leaf in grams
 
-harvest details
-
-a harvestCRU
-
-# of leaves harvested
-
-weight of harvest in grams
-
-datetime of harvest
-
-harvest summaryR
-
-total weight harvested in grams
-
-total # of leaves harvested
-
-average weight of a leaf in grams
-
-grow conditions
+## environmental conditions
 
 conditions added so far
 
@@ -44,7 +34,7 @@ datetime
 
 value
 
-resources used in experiment
+## resources used while growing
 
 resources listCRUD
 
