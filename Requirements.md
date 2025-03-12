@@ -9,7 +9,7 @@ a grow run can include any of the following:
 
 ## harvests
    * harvestCRU
-      * # of leaves harvested
+      * \# of leaves harvested
       * weight of harvest in grams
       * datetime of harvest
       * harvest summaryR
