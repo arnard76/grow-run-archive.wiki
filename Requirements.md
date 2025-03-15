@@ -2,7 +2,9 @@ a grow run can include any of the following:
 
 * name
 * timezones for datetimes (hidden)
-    * default: if GR has location, use GR local timezone, else use the user local timezone
+    * default: 
+       * if GR has location: use GR local timezone
+       * else use the user local timezone ✅
 * start & end datetimes (RUD)
 * durationR
   calculated from start & end date time
