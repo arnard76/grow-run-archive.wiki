@@ -1,6 +1,7 @@
 a grow run can include any of the following:
 
 * name
+* location (CRUD)
 * timezones for datetimes (hidden)
     * default: 
        * if GR has location: use GR local timezone
