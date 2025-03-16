@@ -48,4 +48,6 @@ add resource usageCRUD
 which resource was used?
 
 how much was used?
+when was the resource used in the grow run? 
+   * could be single time like seeds or duration like electricity
 
