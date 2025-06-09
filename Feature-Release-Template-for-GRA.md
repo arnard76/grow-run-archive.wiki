@@ -13,8 +13,7 @@
 7. Development
     1. Merge to dev branch
     2. Development Environment: Deploy
-    3. Development Deployment: All E2E tests pass; 
-    4. Development Deployment: Manually E2E test feature
+    3. Development Deployment: All E2E tests pass and/or manually E2E test feature
 8. Production
     1. Merge to master
     2. Production Environment: Deploy
